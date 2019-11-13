@@ -13,7 +13,6 @@ Flask modules:
 - Flask-WTF
 - Flask-Migrate
 - Flask-SQLAlchemy
-- Flask-Bcrypt
 - Flask-SocketIO
 
 
