@@ -17,7 +17,7 @@
 7. Create a .env file in root of project and add FLASK_ENV and SECRET_KEY variables with your values.
    - FLASK_ENV - Flask environment, development or production. Ex: FLASK_ENV=development
    - SECRET_KEY - Your secret key into app. Ex: SECRET_KEY=your_secret_key
-8. Run server: ```gunicorn --bind 0.0.0.0:5000 --worker-class eventlet --workers 4 wsgi:app```,
+8. Run server: ```gunicorn wsgi:app --worker-class eventlet -w 4 -b 0.0.0.0:8000 --reload```,
 9. Access [http://localhost:8000](http://localhost:8000),
 10. Application is up.
 
@@ -31,7 +31,7 @@ Change ```pi``` with your system user.
 
 ```bash
 [program:lisapi]
-command = /home/pi/lisapi/.venv/bin/gunicorn --bind 0.0.0.0:5000 --worker-class eventlet --workers 4 wsgi:app
+command = /home/pi/lisapi/.venv/bin/gunicorn wsgi:app --worker-class eventlet -w 4 -b 0.0.0.0:5000 --reload
 directory = /home/pi/lisapi
 user = pi   
 autostart = true
