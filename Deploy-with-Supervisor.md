@@ -31,7 +31,7 @@ Change ```pi``` with your system user.
 
 ```bash
 [program:lisapi]
-command = /home/pi/lisapi/.venv/bin/gunicorn wsgi:app --worker-class eventlet -w 4 -b 0.0.0.0:5000 --reload
+command = /home/pi/lisapi/.venv/bin/gunicorn wsgi:app --worker-class eventlet -w 4 -b 0.0.0.0:5000
 directory = /home/pi/lisapi
 user = pi   
 autostart = true
