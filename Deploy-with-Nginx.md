@@ -14,23 +14,16 @@ Insert this content:
 server {
     server_name _;
     location /static {
-    alias /home/pi/lisapi/app/static;
+    alias /home/raspb/lisapi/lisapi/static;
         autoindex on;
         expires max;
     }
     location / {
-        include proxy_params;
         proxy_pass http://localhost:8000;
-        proxy_set_header Host $host;
-        proxy_set_header X-Real-IP $remote_addr;
-    }
-    location /socket.io {
-        include proxy_params;
         proxy_http_version 1.1;
-        proxy_buffering off;
         proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection "Upgrade";
-        proxy_pass http://localhost:8000/socket.io;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
     }
         error_log /var/log/nginx/lisapi_error.log;
         access_log /var/log/nginx/lisapi_access.log;
