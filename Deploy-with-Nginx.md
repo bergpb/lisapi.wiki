@@ -13,7 +13,7 @@
 3. Create a virtualenv: ```python -m venv .venv```,
 4. Install python dependencies: ```pip install -r requirements.txt```,
 5. Activate virtualenv: ```source .venv/bin/activate```,
-6. Run ```flask db-init``` to run migrations and create admin user,
+6. Run ```flask db init && flask db migrate && flask db upgrade && flask seed``` to run migrations and create admin user,
 7. Create a .env file in root of project and add FLASK_ENV and SECRET_KEY variables with your values.
    - FLASK_ENV - Flask environment, development or production. Ex: FLASK_ENV=development
    - SECRET_KEY - Your secret key into app. Ex: SECRET_KEY=your_secret_key
