@@ -1,5 +1,3 @@
-# Deploy with supervisor to local access
-
 ## Install OS dependencies
 
 ```sudo apt install python-pip python-virtualenv supervisor```
