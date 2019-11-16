@@ -10,11 +10,14 @@ sudo ln -s /etc/nginx/sites-available/lisapi /etc/nginx/sites-enabled/lisapi
 sudo nano /etc/nginx/sites-available/lisapi
 ```
 Insert this content:
+
+* Change ```pi``` with your current user.
+
 ```bash
 server {
     server_name _;
     location /static {
-    alias /home/raspb/lisapi/lisapi/static;
+    alias /home/pi/lisapi/lisapi/static;
         autoindex on;
         expires max;
     }
