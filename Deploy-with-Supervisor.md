@@ -11,10 +11,10 @@
 3. Create a virtualenv: ```python -m venv .venv```,
 4. Activate virtualenv: ```source .venv/bin/activate```,
 5. Install python dependencies: ```pip install -r requirements.txt```,
-6. Run ```flask db init && flask db migrate && flask db upgrade && flask seed``` to run migrations and create admin user,
-7. Create a .env file in root of project and add FLASK_ENV and SECRET_KEY variables with your values.
+6. Create a .env file in root of project and add FLASK_ENV and SECRET_KEY variables with your values.
    - FLASK_ENV - Flask environment, development or production. Ex: FLASK_ENV=development
    - SECRET_KEY - Your secret key into app. Ex: SECRET_KEY=your_secret_key
+7. Run ```flask db init && flask db migrate && flask db upgrade && flask seed``` to run migrations and create admin user,
 8. Run server: ```gunicorn wsgi:app --worker-class eventlet -w 1 --timeout 120 --no-sendfile -b 0.0.0.0:8000```,
 9. Access [http://your_ip:8000](http://your_ip:8000),
 10. Lisa is up.
