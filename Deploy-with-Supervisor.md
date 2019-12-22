@@ -17,7 +17,7 @@
    - SECRET_KEY - Your secret key into app. Ex: SECRET_KEY=your_secret_key
 8. Run server: ```gunicorn wsgi:app --worker-class eventlet -w 1 --timeout 120 --no-sendfile -b 0.0.0.0:8000```,
 9. Access [http://your_ip:8000](http://your_ip:8000),
-10. Application is up.
+10. Lisa is up.
 
 ### Creating a supervisor configuration
 
@@ -48,4 +48,4 @@ sudo supervisorctl restart lisapi
 ```
 ---
 
-4. Access your local ip to open application.
+4. Access [http://your_ip:8000](http://your_ip:8000) to open application.
