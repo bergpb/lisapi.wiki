@@ -9,8 +9,8 @@
 1. Clone project,
 2. Enter in project folder,
 3. Create a virtualenv: ```python -m venv .venv```,
-4. Install python dependencies: ```pip install -r requirements.txt```,
-5. Activate virtualenv: ```source .venv/bin/activate```,
+4. Activate virtualenv: ```source .venv/bin/activate```,
+5. Install python dependencies: ```pip install -r requirements.txt```,
 6. Run ```flask db init && flask db migrate && flask db upgrade && flask seed``` to run migrations and create admin user,
 7. Create a .env file in root of project and add FLASK_ENV and SECRET_KEY variables with your values.
    - FLASK_ENV - Flask environment, development or production. Ex: FLASK_ENV=development
