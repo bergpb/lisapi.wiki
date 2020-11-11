@@ -1,6 +1,6 @@
 ## Install OS dependencies
 
-```sudo apt install python-pip python-virtualenv supervisor```
+```sudo apt install python3-virtualenv supervisor```
 
 ---
 
@@ -8,9 +8,9 @@
 
 1. Clone project,
 2. Enter in project folder,
-3. Create a virtualenv: ```python -m venv .venv```,
+3. Create a virtualenv: ```python3 -m venv .venv```,
 4. Activate virtualenv: ```source .venv/bin/activate```,
-5. Install python dependencies: ```pip install -r requirements.txt```,
+5. Install python dependencies: ```pip install -r requirements_prod.txt```,
 6. Create a .env file in root of project and add FLASK_ENV and SECRET_KEY variables with your values.
    - FLASK_ENV - Flask environment, development or production. Ex: FLASK_ENV=development
    - SECRET_KEY - Your secret key into app. Ex: SECRET_KEY=your_secret_key
@@ -19,7 +19,7 @@
 9. Access [http://your_ip:8000](http://your_ip:8000),
 10. Lisa is up.
 
-### Creating a supervisor configuration
+### Creating a Supervisor configuration
 
 1. Running with supervisor you have many options to control application execution.
 This configuration starts application with O.S. start, and restarts automatically if something going wrong.
