@@ -2,7 +2,11 @@
 
 ### Creating a Nginx configuration
 
-1. Removing default and creating new configuration file:
+1. Install ```nginx```:
+    
+    ```sudo apt install nginx -y```
+
+2. Removing default and creating new configuration file:
 ```bash
 sudo rm /etc/nginx/sites-enabled/default
 sudo touch /etc/nginx/sites-available/lisapi
@@ -32,10 +36,10 @@ server {
         access_log /var/log/nginx/lisapi_access.log;
 }
 ```
-2. Save file.
-3. Check config and restart ```nginx``` service:
+3. Save file.
+4. Check config and restart ```nginx``` service:
 ```bash
 sudo nginx -t
 sudo service nginx restart
 ```
-4. Access your remote url.
+5. Access your remote url.
