@@ -36,7 +36,7 @@ Description=LisaPi Application
 After=network.target
 
 [Service]
-User=raspb
+User=pi
 WorkingDirectory=/home/pi/lisapi
 ExecStart=/home/pi/lisapi/.venv/bin/gunicorn --worker-class eventlet -w 1 --timeout 120 --no-sendfile -b 0.0.0.0:8000 wsgi:app
 Restart=always
