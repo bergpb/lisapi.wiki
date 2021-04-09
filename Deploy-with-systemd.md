@@ -1,9 +1,9 @@
 ## Install OS dependencies
 
-Obs: Assuming it was installed ```Raspberry Pi OS (32-bit) with desktop``` version:
+Obs: Assuming it was installed ```Raspberry Pi OS (32-bit) with Desktop``` version:
 Maybe with other version, be necessary install another dependencies.
 
-```sudo apt install python3-virtualenv```
+```sudo apt install python3-venv```
 
 ---
 
